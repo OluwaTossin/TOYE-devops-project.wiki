@@ -257,3 +257,5 @@
     ```
 ![image](https://github.com/user-attachments/assets/4f844285-f3c6-4750-a5e2-37d2c8752348)
 ![image](https://github.com/user-attachments/assets/c5de3e75-b41d-45f8-8dd9-7f272c3ba703)
+
+[Previous: Step 5: Continuous Integration (CI) with GitHub Actions](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-5:-Continuous-Integration-(CI)-with-GitHub-Actions) | [Next: Step 7: Monitoring and Logging with Prometheus and Grafana](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-7:-Monitoring-and-Logging-with-Prometheus-and-Grafana)
