@@ -197,3 +197,5 @@ To securely log in to Docker Hub, you need to store your Docker Hub credentials 
     git push origin main
     ```
 ![image](https://github.com/user-attachments/assets/9475dce7-676b-47e9-86e1-f74da1509ff8)
+
+[Previous: Step 4: Infrastructure as Code (IaC) with Terraform on AWS](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-4:-Infrastructure-as-Code-(IaC)-with-Terraform-on-AWS) | [Next: Step 6: Continuous Deployment (CD) with AWS EKS](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-6:-Continuous-Deployment-(CD)-with-AWS-EKS)
