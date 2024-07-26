@@ -276,3 +276,5 @@ Set up alerts based on your key metrics.
 ![image](https://github.com/user-attachments/assets/9c0111c3-f20d-4672-94f2-54ea9532e112)
 ![image](https://github.com/user-attachments/assets/a223f10f-fc43-4752-96c4-5d2ff3a7f9b3)
 ![image](https://github.com/user-attachments/assets/e6d19a56-8d56-41b2-9c5a-cce6df2614a8)
+
+[Previous: Step 6: Continuous Deployment (CD) with AWS EKS](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-6:-Continuous-Deployment-(CD)-with-AWS-EKS) | [Next: Step 8: Bonus Tasks (Security and Scalability)](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-8:-Bonus-Tasks-(Security-and-Scalability))
