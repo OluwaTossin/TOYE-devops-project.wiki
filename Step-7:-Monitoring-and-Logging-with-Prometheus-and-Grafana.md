@@ -37,8 +37,7 @@
 
 ### 2. Create Prometheus and Grafana Configurations
 
-**Prometheus Configuration:** Prometheus should come with default configurations that are generally sufficient for basic monitoring. Customize as needed.
-
+**Prometheus Configuration** 
 **Grafana Configuration:**
 
 1. **Retrieve the admin password for Grafana:**
