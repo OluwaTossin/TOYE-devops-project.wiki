@@ -16,6 +16,9 @@
     - After the EKS cluster is created, navigate to the **Node groups** section in the EKS console.
     - Click on **Add node group**.
 
+![image](https://github.com/user-attachments/assets/e85e138f-76bc-40d4-8721-b40495707ecc)
+
+
 4. **Verify Node Status:**
     Use `kubectl` to verify that the nodes are ready:
 
