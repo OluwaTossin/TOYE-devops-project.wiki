@@ -94,15 +94,14 @@
       ```
 ![image](https://github.com/user-attachments/assets/6591ecbd-42ee-46f8-8981-7bab6f42d4f7)
 
-
-
-    - Run the Docker container:
-
-      ```sh
-      docker run -p 3000:3000 toye-devops-project
-      ```
+  Run the Docker container:
+ ```
+   docker run -p 3000:3000 toye-devops-project
+ ```
+   
 
     - Verify the application is running by visiting [http://localhost:3000](http://localhost:3000) in your browser. You should see the message "Hello, World!".
+
 ![image](https://github.com/user-attachments/assets/1149a43e-e713-4f85-b191-8d7b94bb14f5)
 
 
