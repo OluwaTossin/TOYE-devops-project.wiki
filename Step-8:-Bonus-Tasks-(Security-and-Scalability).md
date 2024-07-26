@@ -5,8 +5,6 @@
 **1. Configure SSL/TLS using AWS Certificate Manager:**
 
 1. **Open AWS Certificate Manager (ACM):**
-   - Log in to the AWS Management Console.
-   - Navigate to the ACM service.
 
 2. **Request a Public Certificate:**
    - Click on "Create a private CA".
@@ -24,9 +22,9 @@
 
 
 4. **Input Distinguished Name Options:**
-   - **Organization (O):** Enter your company name.
+   - **Organization (O):** Enter company name.
    - **Organization unit (OU):** Enter the department (e.g., IT, HR).
-   - **Country name (C):** Select your country.
+   - **Country name (C):** Select a country.
    - **Locality name:** Enter your city.
    - **Common name (CN):** Enter the name of the CA (e.g., Example CA 1).
 
@@ -43,50 +41,7 @@
    - Check the box to authorize ACM to renew certificates.
    - Acknowledge the pricing and click "Create CA".
 
-
-**2. Implement IAM Roles and Policies for Least Privilege:**
-
-1. **Create a Custom IAM Policy:**
-   - Navigate to the IAM service in the AWS Management Console.
-   - Click on "Policies" and then "Create policy".
-   - Define the policy with the necessary permissions. The below policy is to allow only S3 read access:
-
-     ```json
-     {
-       "Version": "2012-10-17",
-       "Statement": [
-         {
-           "Effect": "Allow",
-           "Action": [
-             "s3:GetObject",
-             "s3:ListBucket"
-           ],
-           "Resource": [
-             "arn:aws:s3:::your-bucket-name",
-             "arn:aws:s3:::your-bucket-name/*"
-           ]
-         }
-       ]
-     }
-     ```
-
-   - Click "Review policy", give it a name, and create the policy.
-
-2. **Create a Custom IAM Role:**
-   - Navigate to "Roles" and click "Create role".
-   - Select "AWS service" and then "EC2" as the trusted entity.
-   - Click "Next: Permissions".
-   - Attach the custom policy you created earlier.
-   - Click "Next: Tags" to add any tags if needed, then "Next: Review".
-   - Give the role a name (e.g., `EC2S3ReadOnlyRole`) and create the role.
-
-3. **Attach the IAM Role to Your EC2 Instances:**
-   - Navigate to the EC2 service.
-   - Select the instance you want to attach the role to.
-   - Click "Actions" -> "Security" -> "Modify IAM role".
-   - Select the role you created and click "Update IAM role".
-
-# #### Then for Scalability:
+# Then for Scalability:
 
 **1. Configure Auto-Scaling for the EKS Cluster Using Horizontal Pod Autoscaler (HPA):**
 
