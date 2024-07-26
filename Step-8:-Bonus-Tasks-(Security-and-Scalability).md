@@ -203,4 +203,4 @@
        -n kube-system \
        cluster-autoscaler=k8s.gcr.io/autoscaler/cluster-autoscaler:v1.21.0
      ```
-[Previous: Step 7: Monitoring and Logging with Prometheus and Grafana](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-7:-Monitoring-and-Logging-with-Prometheus-and-Grafana)
+[Previous: Step 7: Monitoring and Logging with Prometheus and Grafana](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-7:-Monitoring-and-Logging-with-Prometheus-and-Grafana) | [Next: Home](https://github.com/OluwaTossin/TOYE-devops-project/wiki)
