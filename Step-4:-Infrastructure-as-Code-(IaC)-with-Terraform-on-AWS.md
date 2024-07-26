@@ -162,3 +162,5 @@
     git push origin main
     ```
 ![image](https://github.com/user-attachments/assets/a19b679a-2082-41e4-8bdb-3263c0c35ffe)
+
+[Previous: Step 3: Create a Simple Node.js Application](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-3:-Create-a-Simple-Node.js-Application) | [Next: Step 5: Continuous Integration (CI) with GitHub Actions](https://github.com/OluwaTossin/TOYE-devops-project/wiki/Step-5:-Continuous-Integration-(CI)-with-GitHub-Actions)
